@@ -16,7 +16,7 @@ _06-10-2020_
 * Documentação suplementar: [nodeschool.io](https://nodeschool.io/)
 * Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objectivo inicial de uma linguagem de _scripting_ para o **browser** até à sua execução no ambiente **Node.js**
 * Papel da linguagem Javascript como: alto nível (e.g. Java, C, etc) e intermédia (e.g. bytecodes, IL).
-* SLIDES: [slides/pi-52d-aula01.pdf]
+* SLIDES: [pi-52d-aula01.pdf](slides/pi-52d-aula01.pdf)
 
 
 ## <a name="aula-03">Aula 03 - Scopes, Tipos</a>
