@@ -39,6 +39,7 @@ _09-10-2020_
 * operador `typeof` e `instanceof`
 * **Objecto Literal**: `{ prop1: valor1, prop: valor2, …}`
 * **propriedades** são membros de um objecto que armazenam valores.
+* SLIDES: [pi-52d-aula01.pdf](slides/pi-52d-aula02.pdf)
 
 
 ## <a name="aula-04">Aula 04 - Objectos e Funções</a>
