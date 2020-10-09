@@ -74,3 +74,6 @@ _09-10-2020_
    * Enumeração sobre nomes das propriedades  de um objecto – `for(var key in objRef)`
    * Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
    * Chamar um método com nome dado por uma expressão: `obj[exp]()`
+***
+* SLIDES: [pi-52d-aula03.pdf](slides/pi-52d-aula03.pdf)
+* [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-02)
