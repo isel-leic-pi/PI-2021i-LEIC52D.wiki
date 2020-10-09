@@ -1,5 +1,7 @@
 **Aulas**
-* [Aula 01 - Apresentação](#aula-01)
+* _06-10-2020_ - [Aula 01 - Apresentação](#aula-01)
+* _08-10-2020_ - [Aula 02 - Scopes, Tipos](#aula-02)
+* _09-10-2020_ - [Aula 03 - Objectos e Funções](#aula-03)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -19,8 +21,8 @@ _06-10-2020_
 * SLIDES: [pi-52d-aula01.pdf](slides/pi-52d-aula01.pdf)
 
 
-## <a name="aula-03">Aula 03 - Scopes, Tipos</a>
-_09-10-2020_
+## <a name="aula-02">Aula 02 - Scopes, Tipos</a>
+_08-10-2020_
 
 * Análise das características da linguagem de programação Javascript como: **dinâmica**, **untyped**, e **interpretada**.
 * [Duck Typing](https://en.wikipedia.org/wiki/Duck_typing)
@@ -39,8 +41,16 @@ _09-10-2020_
 * operador `typeof` e `instanceof`
 * **Objecto Literal**: `{ prop1: valor1, prop: valor2, …}`
 * **propriedades** são membros de um objecto que armazenam valores.
-* SLIDES: [pi-52d-aula01.pdf](slides/pi-52d-aula02.pdf)
+* SLIDES: [pi-52d-aula02.pdf](slides/pi-52d-aula02.pdf)
 
 
-## <a name="aula-04">Aula 04 - Objectos e Funções</a>
-_12-10-2020_
+## <a name="aula-03">Aula 03 - Objectos e Funções</a>
+_09-10-2020_
+
+* **Node.js**:
+  * = `AVE` +  gestão de dependencias (bibliotecas)
+  * = `V8 ` +  `NPM` _package manager_
+* **V8 JavaScript Engine** projecto _open-source_ de uma máquina virtual da Google, parte integrante do Browser Chrome, lançado em 2008.
+* **V8** como um **Ambiente Virtual de Execução** com as mesmas características de outros ambientes como JVM, ou CLR.
+* Os componentes são distribuídos em código fonte JavaScript, podendo o JavaScript ter também uma perspectiva de **linguagem intermédia** como _target_ de compiladores de linguagens como o TypeScript, Python, entre outras.
+***
