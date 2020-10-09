@@ -6,12 +6,22 @@
 
 ## <a name="tpc-02">TPC 02</a> ##
 
-* Resolver o workshop [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+Implementar `function inspect(obj)`:
+* Escreve na console os pares nome valor de propriedades de obj:`nome-prop = valor`
+* Se a propriedade for um método (função) apresenta o resultado da chamada à função.
+  * só para métodos sem parametros. Os métodos com parametros são ignorados.
+
+=> Colocar a resolução num repositório  Github e adicionar `fmcarvalho`
+
 
 ## <a name="tpc-03">TPC 03</a> ##
 
+* Resolver o workshop [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+
+## <a name="tpc-04">TPC 04</a> ##
+
 * Resolver o workshop [Learn you node](https://github.com/workshopper/learnyounode)
 
-## <a name="tpc-05">TPC 04</a> ##
+## <a name="tpc-05">TPC 05</a> ##
 
 Alterar o programa ....
