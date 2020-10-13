@@ -104,4 +104,4 @@ Object.defineProperty(Point.prototype, 'module', {
 * Enumerar todas as propriedades: `for(let propName of  Object.getOwnPropertyNames(obj))`
 ***
 * SLIDES: [pi-52d-aula04.pdf](slides/pi-52d-aula04.pdf)
-* [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
+* [TPC3](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
