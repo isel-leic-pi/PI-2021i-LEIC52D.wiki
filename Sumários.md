@@ -2,6 +2,8 @@
 * _06-10-2020_ - [Aula 01 - Apresentação](#aula-01)
 * _08-10-2020_ - [Aula 02 - Scopes, Tipos](#aula-02)
 * _09-10-2020_ - [Aula 03 - Funções, Objectos e _Prototype_](#aula-03)
+* _13-10-2020_ - [Aula 04 - Constructor, Prototype e Class](#aula-04)
+
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -71,9 +73,35 @@ _09-10-2020_
 * **Funções** têm uma capacidade adicional sobre os objectos que é poderem ser **invocadas**.,
 ***
 * Introspecção sobre objectos em Javascript  (comparação com Reflexão via .Net ou Java):
-   * Enumeração sobre nomes das propriedades  de um objecto – `for(var key in objRef)`
+   * Enumeração sobre nomes das propriedades  de um objecto – `for(let key in objRef)`
    * Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
    * Chamar um método com nome dado por uma expressão: `obj[exp]()`
 ***
 * SLIDES: [pi-52d-aula03.pdf](slides/pi-52d-aula03.pdf)
 * [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-02)
+
+## <a name="aula-04">Aula 04 - Constructor, Prototype e Class</a>
+_13-10-2020_
+
+***
+* **Função Construtora**
+* Chamada realizada com o operador prefixo `new`
+* O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito
+* Associação de método de instância por via do **Prototype**
+  * e.g. `Point.prototype.module = function() {return Math.sqrt(this.x*this.x + this.y*this.y)}`
+***
+* Definição equivalente com `class` em ECMAScript 6
+* Os métodos correspondem a proprieades _not enumerable_ `<=>`:
+```js
+Object.defineProperty(Point.prototype, 'module', {
+    value: function() {
+        return Math.sqrt(this.x*this.x + this.y*this.y)
+    }
+})
+```
+***
+* Enumerar propriedades visíveis: `for(let propName in obj)`
+* Enumerar todas as propriedades: `for(let propName of  Object.getOwnPropertyNames(obj))`
+***
+* SLIDES: [pi-52d-aula04.pdf](slides/pi-52d-aula04.pdf)
+* [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
