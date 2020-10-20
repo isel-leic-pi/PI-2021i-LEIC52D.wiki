@@ -139,3 +139,6 @@ Object.defineProperty(Point.prototype, 'module', {
   * Por cada chamada a uma função é criado um novo conjunto de variáveis com o contexto dessa função;
   * As funções internas têm acesso às variáveis locais (parâmetros, ou não);
   * NESTE caso, o ciclo de vida das variáveis externas é prolongado (apenas se for usada a função interna).
+***
+* SLIDES: [pi-52d-aula08.pdf](slides/pi-52d-aula08.pdf)
+* [TPC4](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-04)
