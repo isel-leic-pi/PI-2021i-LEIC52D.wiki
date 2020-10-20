@@ -3,6 +3,10 @@
 * _08-10-2020_ - [Aula 02 - Scopes, Tipos](#aula-02)
 * _09-10-2020_ - [Aula 03 - Funções, Objectos e _Prototype_](#aula-03)
 * _13-10-2020_ - [Aula 04 - Constructor, Prototype e Class](#aula-04)
+* _15-10-2020_ - Aula 05 - Laboratório 1 - Functional Javascript Workshop
+* _15-10-2020_ - Aula 06 - Laboratório 2 - Functional Javascript Workshop
+* _16-10-2020_ - Aula 07 - Laboratório 3 - Functional Javascript Workshop
+* _20-10-2020_ - [Aula 08 - _calling convention_](#aula-08)
 
 
 **Livro de Referência**: 
@@ -105,3 +109,33 @@ Object.defineProperty(Point.prototype, 'module', {
 ***
 * SLIDES: [pi-52d-aula04.pdf](slides/pi-52d-aula04.pdf)
 * [TPC3](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
+
+## <a name="aula-08">Aula 08 - _calling convention_</a>
+
+* As funções são declaradas como **literais** que criam um **valor função**. 3 formas:
+  * função com nome e.g. `function foo() {}`
+  * função sem nome e.g. `function () {}` (função anónima)
+  * **arrow function** e.g. `() => {}` (função anónima)
+***
+* Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+* **Funções anónimas têm a propriedade name igual `""` string vazia**.
+* O **nome da variável que refere uma função** `!=` da propriedade `name` dessa função
+***
+* Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+* `arguments` é uma colecção com o mesmo comportamento de array mas **sem os seus métodos**.
+* O número de **argumentos**, não tem que coincidir com o número de **parâmetros**
+* 4 formas de chamar uma função:
+  * Como uma função (sem _target_) => `this` igual a `undefined`
+  * Como um método de instância -- `this` igual ao `target` e.g. `target.methodName()`
+  * Como construtor -- `this` igual ao objecto criado e.g. `new funcName()`
+  * com `apply()` ou `call()`
+***
+* **Função Construtora**
+* Chamada realizada com o operador prefixo `new`
+* O operador `new` altera o significado do `this` que refere o objecto criado;
+* O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+***
+**Closure**:
+  * Por cada chamada a uma função é criado um novo conjunto de variáveis com o contexto dessa função;
+  * As funções internas têm acesso às variáveis locais (parâmetros, ou não);
+  * NESTE caso, o ciclo de vida das variáveis externas é prolongado (apenas se for usada a função interna).
