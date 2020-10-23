@@ -7,7 +7,8 @@
 * _15-10-2020_ - Aula 06 - Laboratório 2 - Functional Javascript Workshop
 * _16-10-2020_ - Aula 07 - Laboratório 3 - Functional Javascript Workshop
 * _20-10-2020_ - [Aula 08 - _calling convention_](#aula-08)
-
+* _22-10-2020_ - [Aula 09 - Node.js](#aula-09)
+* _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -142,3 +143,45 @@ Object.defineProperty(Point.prototype, 'module', {
 ***
 * SLIDES: [pi-52d-aula08.pdf](slides/pi-52d-aula08.pdf)
 * [TPC4](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-04)
+
+
+## <a name="aula-09">Aula 09 - Node.js</a>
+
+* `package.json`
+* `npm init`
+* `npm install <pkg> --save` -- download módulo `<pkg>` e actualiza `package.json`
+* repositório local `node_modules` -- Adicionar ao `.gitignore`
+* `npm install` -- download das bibliotecas especificadas em `package.json`
+***
+* **CommonJS** -- definição do formato dos módulos.
+* `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
+* `module.exports`
+* `fs = require('fs')` -- módulo _file system_
+* Exemplos de utilização da API síncrona de `sync-request`: 
+    * `req('GET', 'http://example.com').getBody().toString()`
+***
+* Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+* **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre. 
+* _Felix Geisendörfer_: “everything runs in parallel except your code.”
+* Vários **callbacks** podem responder a um mesmo evento, **mas só um** é executado em cada instante – **sequencialmente**.
+* Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+* Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+* Todas as operações de IO do Node.js podem ser executadas emsimultaneo e.g. ler ficheiros; peidos HTTP,….
+* As operações de IO usam técnicas **non-blocking**.
+****
+[github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
+* SLIDES: [pi-52d-aula09.pdf](slides/pi-52d-aula09.pdf)
+
+## <a name="aula-10">Aula 10 - Sync versus Async</a>
+
+* Distinção entre modelo de chamada **síncrono** versus **assíncrono**. Exemplos.
+* Exemplificação em **Node Js** de uma sequência de pedidos Http de forma Síncrona versus Assíncrona através dos módulos `sync-request` vs `request`.
+* **Idiomatic Node.js callback convention** -- `(err, data) => void`
+* Características do modelo de _callback_ do node.js: 
+    * `(err, data) => void`
+    * O _callback_ é o último parâmetro passado a um método assíncrono.
+    * Idioma: `if(err) return cb(err)`
+    * Em caso de sucesso: `cb(null, data)`
+****
+[github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
+* SLIDES: [pi-52d-aula09.pdf](slides/pi-52d-aula09.pdf)
