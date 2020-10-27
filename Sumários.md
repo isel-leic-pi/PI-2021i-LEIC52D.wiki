@@ -9,6 +9,8 @@
 * _20-10-2020_ - [Aula 08 - _calling convention_](#aula-08)
 * _22-10-2020_ - [Aula 09 - Node.js](#aula-09)
 * _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
+* _23-10-2020_ - Aula 11 - Laboratório 1 - Functional Javascript Workshop
+* _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -108,7 +110,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * Enumerar propriedades visíveis: `for(let propName in obj)`
 * Enumerar todas as propriedades: `for(let propName of  Object.getOwnPropertyNames(obj))`
 ***
-* SLIDES: [pi-52d-aula04.pdf](slides/pi-52d-aula04.pdf)
+* SLIDES: [pi-52d-aula03-objectos-and-functions.pdf](slides/pi-52d-aula03-objectos-and-functions.pdf)
 * [TPC3](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
 
 ## <a name="aula-08">Aula 08 - _calling convention_</a>
@@ -141,7 +143,7 @@ Object.defineProperty(Point.prototype, 'module', {
   * As funções internas têm acesso às variáveis locais (parâmetros, ou não);
   * NESTE caso, o ciclo de vida das variáveis externas é prolongado (apenas se for usada a função interna).
 ***
-* SLIDES: [pi-52d-aula08.pdf](slides/pi-52d-aula08.pdf)
+* SLIDES: [pi-52d-aula04-constructor-prototype-class.pdf](slides/pi-52d-aula04-constructor-prototype-class.pdf)
 * [TPC4](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-04)
 
 
@@ -170,7 +172,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * As operações de IO usam técnicas **non-blocking**.
 ****
 [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
-* SLIDES: [pi-52d-aula09.pdf](slides/pi-52d-aula09.pdf)
+* SLIDES: [pi-52d-aula08-calling-convention.pdf](slides/pi-52d-aula08-calling-convention.pdf)
 
 ## <a name="aula-10">Aula 10 - Sync versus Async</a>
 
@@ -184,4 +186,22 @@ Object.defineProperty(Point.prototype, 'module', {
     * Em caso de sucesso: `cb(null, data)`
 ****
 [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
-* SLIDES: [pi-52d-aula09.pdf](slides/pi-52d-aula09.pdf)
+* SLIDES: [pi-52d-aula09-node-intro.pdf](slides/pi-52d-aula09-node-intro.pdf)
+
+
+## <a name="aula-12">Aula 12 - Developing asynchronous API</a>
+
+* Revisão do modelo Assíncrono baseado em _Callback_
+* Menção a outras formas de utilização de um modelo de chamada assíncrono (tratado na UC de Programação Concorrente):
+   * _Promises_
+   * `async`/`await`
+* Características do modelo de _callback_ do node.js: 
+    * `(err, data) => void`
+    * O _callback_ é o último parâmetro passado a um método assíncrono.
+    * Idioma: `if(err) return cb(err)`
+    * Em caso de sucesso: `cb(null, data)`
+* Implementação de uma API assíncrona baseada em _callback_
+* Retornar o tamanho do ficheiro e outra função que calcula o somatório dos ficheiros.
+****
+* [TPC5](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-05)
+* SLIDES: [pi-52d-aula12-dev-async-API](slides/pi-52d-aula12-dev-async-API)

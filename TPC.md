@@ -24,4 +24,11 @@ Implementar `function inspect(obj)`:
 
 ## <a name="tpc-05">TPC 05</a> ##
 
-Alterar o programa ....
+Implementar uma função que recebe um array de URLs e devolve a soma dos tamanhos dos corpos das respostas HTTP a esses URLs.
+```js
+function sumBodiesLength()
+```
+Requisitos: 
+* Tirar partido da função anterior `bodyLength` (assíncrona) que pode ser modificada.
+* Não usar variáveis globais.
+* Resultados deixam de ser dados pelas funções em `console.log()`, excepto na aplicação final.
