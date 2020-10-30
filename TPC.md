@@ -37,4 +37,10 @@ Requisitos:
 
 Implementar as funções:
 
-* módulo `users` - `function addUser(username, cb)` - Grava no ficheiro um novo objecto `User` com com o username dado. Nao aceita repetições e dá erro caso já exista um `User` com o `username` dado
+* módulo `users` - `function addUser(username, cb)` - Grava no ficheiro um novo objecto `User` com com o username dado. Nao aceita repetições e dá erro caso já exista um `User` com o mesmo `username`.
+* módulo `users` - `function addArtist(username, artist, cb)` - Grava e adiciona o `artist` ao _array_ `artists` do objecto `User` com o username dado. Aceita repetições de artistas.
+* módulo `lastfm` - `function searchArtist(artist, cb)` - Pesquisa na Last.fm API se existe um artista com o nome dado.
+
+De seguida implemente a próxima funcionalidade do serviço `vinyl` que tira partido das operações anteriores de `lastfm` e `users`:
+
+* módulo `vinyl` - `function addArtist(username, artist, cb)` - Devolve erro caso não exista um utilizador com o `username` dado ou não exista um artista com o nome dado no parâmetro  `artist`. Caso contrário, chama `addArtist` de `users`.
