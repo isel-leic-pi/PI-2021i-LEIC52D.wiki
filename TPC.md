@@ -32,3 +32,9 @@ Requisitos:
 * Tirar partido da função anterior `bodyLength` (assíncrona) que pode ser modificada.
 * Não usar variáveis globais.
 * Resultados deixam de ser dados pelas funções em `console.log()`, excepto na aplicação final.
+
+## <a name="tpc-05">TPC 06</a> ##
+
+Implementar as funções:
+
+* módulo `users` - `function addUser(username, cb)` - Grava no ficheiro um novo objecto `User` com com o username dado. Nao aceita repetições e dá erro caso já exista um `User` com o `username` dado

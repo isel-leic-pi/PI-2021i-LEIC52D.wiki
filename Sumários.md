@@ -204,4 +204,4 @@ Object.defineProperty(Point.prototype, 'module', {
 * Retornar o tamanho do ficheiro e outra função que calcula o somatório dos ficheiros.
 ****
 * [TPC5](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-05)
-* SLIDES: [pi-52d-aula12-dev-async-API](slides/pi-52d-aula12-dev-async-API)
+* SLIDES: [pi-52d-aula12-dev-async-API](slides/pi-52d-aula12-dev-async-API.pdf)
