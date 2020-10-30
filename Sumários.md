@@ -227,7 +227,7 @@ users.json File ---> fs     ---> users  /
 ## <a name="aula-14">Aula 14 - Service</a>
 
 * **vinyl** -- obter o top das músicas das bandas favoritas de um utilizador.
-* Implementação dos módulos da aplicação vinyl: 1. `lastfm`, 2. `users` e 3. `vinyl`:
+* Implementação dos módulos da aplicação **vinyl**: 1. `lastfm`, 2. `users` e 3. `vinyl`:
   1. `lastfm` -- `getTopTracks(artist, cb)`
   2. `users` -- `function getUser(username, cb)`
   3. `vinyl` -- `function getTopTracks(username, limit, cb)`
