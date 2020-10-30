@@ -224,7 +224,7 @@ users.json File ---> fs     ---> users  /
 * `lastfm` - Análise da fontes de dados Last.fm API
 * `users` - Desenho do formato de dados para armazenar utilizadores e suas bandas favoritas
 
-## <a name="aula-14">Aula 13 - Aula 14 - Service</a>
+## <a name="aula-14">Aula 14 - Service</a>
 
 * **vinyl** -- obter o top das músicas das bandas favoritas de um utilizador.
 * Implementação dos módulos da aplicação vinyl: 1. `lastfm`, 2. `users` e 3. `vinyl`:
