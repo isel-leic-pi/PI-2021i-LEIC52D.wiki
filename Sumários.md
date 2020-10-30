@@ -223,6 +223,9 @@ users.json File ---> fs     ---> users  /
 ```
 * `lastfm` - Análise da fontes de dados Last.fm API
 * `users` - Desenho do formato de dados para armazenar utilizadores e suas bandas favoritas
+****
+* [TPC6](TPC#tpc-06)
+* SLIDES: [pi-52d-aula13-services](pi-52d-aula13-services.pdf)
 
 ## <a name="aula-14">Aula 14 - Service</a>
 
@@ -232,3 +235,5 @@ users.json File ---> fs     ---> users  /
   2. `users` -- `function getUser(username, cb)`
   3. `vinyl` -- `function getTopTracks(username, limit, cb)`
 * Documentação da API com JSDoc
+****
+* [TPC6](TPC#tpc-06)
