@@ -33,7 +33,7 @@ Requisitos:
 * Não usar variáveis globais.
 * Resultados deixam de ser dados pelas funções em `console.log()`, excepto na aplicação final.
 
-## <a name="tpc-05">TPC 06</a> ##
+## <a name="tpc-06">TPC 06</a> ##
 
 Implementar as funções:
 
