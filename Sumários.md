@@ -213,7 +213,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * Martin Fowler “_Enterprise applications are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data_” [Fowler, 2003]. 
 * Simplistic view: `Data` `-->` `Data Layer` `-->` `Domain` `-->` `UI` `-->` U+1F464
 
-U+1F464
+&#128100
 
 ## <a name="aula-13">Aula 13 - Aula 14 - Service</a>
 
