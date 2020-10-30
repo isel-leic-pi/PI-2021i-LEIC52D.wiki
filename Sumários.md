@@ -11,6 +11,8 @@
 * _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
 * _23-10-2020_ - Aula 11 - Laboratório 1 - Functional Javascript Workshop
 * _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
+* _30-10-2020_ - [Aula 13 - Web App and Enterprise Applications](#aula-13)
+* _30-10-2020_ - [Aula 14 - Service](#aula-14)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -205,3 +207,14 @@ Object.defineProperty(Point.prototype, 'module', {
 ****
 * [TPC5](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-05)
 * SLIDES: [pi-52d-aula12-dev-async-API](slides/pi-52d-aula12-dev-async-API.pdf)
+
+## <a name="aula-13">Aula 13 - Web App and Enterprise Applications</a>
+
+* Martin Fowler “_Enterprise applications are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data_” [Fowler, 2003]. 
+* Simplistic view: `Data` `-->` `Data Layer` `-->` `Domain` `-->` `UI` `-->` U+1F464
+
+U+1F464
+
+## <a name="aula-13">Aula 13 - Aula 14 - Service</a>
+
+
