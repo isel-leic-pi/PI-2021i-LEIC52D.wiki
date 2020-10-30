@@ -211,10 +211,24 @@ Object.defineProperty(Point.prototype, 'module', {
 ## <a name="aula-13">Aula 13 - Web App and Enterprise Applications</a>
 
 * Martin Fowler “_Enterprise applications are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data_” [Fowler, 2003]. 
-* Simplistic view: `Data` `-->` `Data Layer` `-->` `Domain` `-->` `UI` `-->` U+1F464
-
-&#128100
+* Simplistic view: &#128194; `-->` `Data Layer` `-->` `Domain` `-->` `UI` `-->` &#128100;
+* 3 Layers or Tiers
+* Exemplo: BD SQL `-->` JDBC `-->` Model + Services `-->` HTML + CSS + Css `-->` &#127760;
+* **vinyl** -- Desenho de uma aplicação Web para gestão de listas de bandas favoritas por utilizador.
+* **vinyl**:
+```
+Last.fm API     ---> urllib ---> lastfm \
+                                         ---> vinyl ---> UI
+users.json File ---> fs     ---> users  /
+```
+* `lastfm` - Análise da fontes de dados Last.fm API
+* `users` - Desenho do formato de dados para armazenar utilizadores e suas bandas favoritas
 
 ## <a name="aula-13">Aula 13 - Aula 14 - Service</a>
 
-
+* **vinyl** -- obter o top das músicas das bandas favoritas de um utilizador.
+* Implementação dos módulos da aplicação vinyl: 1. `lastfm`, 2. `users` e 3. `vinyl`:
+  1. `lastfm` -- `getTopTracks(artist, cb)`
+  2. `users` -- `function getUser(username, cb)`
+  3. `vinyl` -- `function getTopTracks(username, limit, cb)`
+* Documentação da API com JSDoc
