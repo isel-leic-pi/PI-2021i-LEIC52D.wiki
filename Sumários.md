@@ -225,7 +225,7 @@ users.json File ---> fs     ---> users  /
 * `users` - Desenho do formato de dados para armazenar utilizadores e suas bandas favoritas
 ****
 * [TPC6](TPC#tpc-06)
-* SLIDES: [pi-52d-aula13-services](pi-52d-aula13-services.pdf)
+* SLIDES: [pi-52d-aula13-services](slides/pi-52d-aula13-services.pdf)
 
 ## <a name="aula-14">Aula 14 - Service</a>
 
