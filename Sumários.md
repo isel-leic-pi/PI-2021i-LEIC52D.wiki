@@ -9,10 +9,12 @@
 * _20-10-2020_ - [Aula 08 - _calling convention_](#aula-08)
 * _22-10-2020_ - [Aula 09 - Node.js](#aula-09)
 * _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
-* _23-10-2020_ - Aula 11 - Laboratório 1 - Functional Javascript Workshop
+* _23-10-2020_ - Aula 11 - Laboratório 4 - Functional Javascript Workshop
 * _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
 * _30-10-2020_ - [Aula 13 - Web App and Enterprise Applications](#aula-13)
 * _30-10-2020_ - [Aula 14 - Service](#aula-14)
+* _31-10-2020_ - Aula 15 - Laboratório 5 - TPC06
+* _03-11-2020_ - Aula 16 - Laboratório 6 - TPC06 e workshop Learn you Node
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
