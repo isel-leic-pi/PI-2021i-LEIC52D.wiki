@@ -44,3 +44,9 @@ Implementar as funções:
 De seguida implemente a próxima funcionalidade do serviço `vinyl` que tira partido das operações anteriores de `lastfm` e `users`:
 
 * módulo `vinyl` - `function addArtist(username, artist, cb)` - Devolve erro caso não exista um utilizador com o `username` dado ou não exista um artista com o nome dado no parâmetro  `artist`. Caso contrário, chama `addArtist` de `users`.
+
+## <a name="tpc-07">TPC 07</a> ##
+
+Adicionar testes unitários para todas as funcionalidades implementadas no TPC06
+assegurando 99% de cobertura. Deve utilizar mocks e garantir que os testes são
+idempotentes, assegurando que podem ser executados com sucesso repetidamente. 

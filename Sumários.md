@@ -15,6 +15,8 @@
 * _30-10-2020_ - [Aula 14 - Service](#aula-14)
 * _31-10-2020_ - Aula 15 - Laboratório 5 - TPC06
 * _03-11-2020_ - Aula 16 - Laboratório 6 - TPC06 e workshop Learn you Node
+* _05-11-2020_ - [Aula 17 - Unit tests, coverage and mocks](#aula-17)
+* _05-11-2020_ - [Aula 18 - Aula 18 - App Web and routing](#aula-18)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -239,3 +241,46 @@ users.json File ---> fs     ---> users  /
 * Documentação da API com JSDoc
 ****
 * [TPC6](TPC#tpc-06)
+
+## <a name="aula-17">Aula 17 - Unit tests, coverage and mocks</a>
+
+* JavaScript Testing Frameworks: _nodeunit_, _mocha_, _jest_, etc
+* Using _jest_:
+  1. `npm install --save-dev jest`  
+  3. `npm install --save-dev @types/jest` -- To provide full typing and e.g. intellisense in VS Code
+  3. `jest --init` -- Generate a basic configuration file
+  4. `npm run test` calls `jest` to run tests
+  5. `jest --coverage` to check code coverage
+* Code Coverage
+* Testing Asynchronous Code
+* **Mock** - simulated objects that mimic the behavior of real objects.
+* Implementing a  _mock_ for `urllib`
+  1. `jest.mock('urllib')`
+  2. `urllib.request.mockImplementationOnce(function ....)`
+
+## <a name="aula-18">Aula 18 - App Web and routing</a>
+
+* **URIs**, **Resources** and **Representation**
+* **Schemes**, e.g. _scheme_ `http://`-- protocolo http
+* App WEB: HTTP Server; _Routing_; _Representation_ (e.g. HTML, Json, CSV, other; aka _Views_)
+* _Request Methods_: `GET`, `POST`, `PUT`, `DELETE`.
+* Idempotent property defined by RFC 7231.
+* `PUT` `<versus>` `PUT`
+* Designing routes for _vinyl_ web application:
+```js
+GET    /vinyl/users/<username>          => getUser()
+GET    /vinyl/users                     => getUsers()
+DELETE /vinyl/users/<username>          => removeUser()
+PUT    /vinyl/users/<username>          => addUser()   // unique usernames
+POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
+```
+***
+* `const server = http.createServer((req, res) => ...)` - instance of HTTP server.
+* `server.listen(8000)` - run and listen on port.
+* `res.writeHead(statusCode[, statusMessage][, headers])`
+* `res.write(chunk)` -  sends a chunk of the response body.
+* `res.end([data])` - signals that response headers and body have been sent
+****
+* [TPC7](TPC#tpc-07)
+* SLIDES: [pi-52d-aula18-web-app-and-routing](pi-52d-aula18-web-app-and-routing.pdf)
+
