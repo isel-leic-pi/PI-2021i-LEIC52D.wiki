@@ -282,5 +282,5 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 * `res.end([data])` - signals that response headers and body have been sent
 ****
 * [TPC7](TPC#tpc-07)
-* SLIDES: [pi-52d-aula18-web-app-and-routing](pi-52d-aula18-web-app-and-routing.pdf)
+* SLIDES: [pi-52d-aula18-web-app-and-routing](slides/pi-52d-aula18-web-app-and-routing.pdf)
 
