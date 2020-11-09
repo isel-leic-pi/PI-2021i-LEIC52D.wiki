@@ -265,7 +265,7 @@ users.json File ---> fs     ---> users  /
 * App WEB: HTTP Server; _Routing_; _Representation_ (e.g. HTML, Json, CSV, other; aka _Views_)
 * _Request Methods_: `GET`, `POST`, `PUT`, `DELETE`.
 * Idempotent property defined by RFC 7231.
-* `PUT` `<versus>` `PUT`
+* `PUT` `<versus>` `POST`
 * Designing routes for _vinyl_ web application:
 ```js
 GET    /vinyl/users/<username>          => getUser()
