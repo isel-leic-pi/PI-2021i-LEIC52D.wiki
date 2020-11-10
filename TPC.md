@@ -50,3 +50,9 @@ De seguida implemente a próxima funcionalidade do serviço `vinyl` que tira par
 Adicionar testes unitários para todas as funcionalidades implementadas no TPC06
 assegurando 99% de cobertura. Deve utilizar mocks e garantir que os testes são
 idempotentes, assegurando que podem ser executados com sucesso repetidamente. 
+
+## <a name="tpc-08">TPC 08</a> ##
+
+Incluir na resposta de `routes-vinyl` `getUsers` os links para obtenção dos
+detalhes e _top tracks_ de cada utilizador.
+

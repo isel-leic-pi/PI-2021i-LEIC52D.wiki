@@ -17,7 +17,7 @@
 * _03-11-2020_ - Aula 16 - Laboratório 6 - TPC06 e workshop Learn you Node
 * _05-11-2020_ - [Aula 17 - Unit tests, coverage and mocks](#aula-17)
 * _05-11-2020_ - [Aula 18 - App Web and routing](#aula-18)
-* _06-11-2020_ - Aula 19 - Laboratório 7 - TPC06 adição de testes unitários JEST
+* _06-11-2020_ - Aula 19 - Laboratório 7 - TPC07 adição de testes unitários JEST
 * _10-11-2020_ - [Aula 20 - App Web and routing](#aula-20)
 
 **Livro de Referência**: 
@@ -300,4 +300,6 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 * Handling errors and distinguishing between errors on server or client side
 * Parsing _route parameters_ and _query string_
 * Modules `url` and `querystring`
-
+****
+* [TPC8](TPC#tpc-08)
+* SLIDES: [pi-52d-aula18-web-app-and-routing](slides/pi-52d-aula18-web-app-and-routing.pdf)
