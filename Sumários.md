@@ -312,12 +312,12 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 * Solving the [TPC8](TPC#tpc-08)
 * Highlight the difference between changing the Resource versus its Representation
 ***
-* Distinguish between Unit and Integration testes.
+* Distinguish between Unit and Integration tests.
 * Mention different alternatives and approaches for integration tests of a web API.
 * E.g. Postman, frisby js
 * Validate responses status codes and JSON content.
 * `expect(handler, [...args])`
-* `status`, `header` and `json`
+* `handler`: `status`, `header` and `json`
 * Ensure that Web API server is running before starting tests.
 * `beforeAll(() => server = fork('./index', ... )`
 
