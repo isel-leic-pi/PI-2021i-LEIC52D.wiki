@@ -56,3 +56,7 @@ idempotentes, assegurando que podem ser executados com sucesso repetidamente.
 Incluir na resposta de `routes-vinyl` `getUsers` os links para obtenção dos
 detalhes e _top tracks_ de cada utilizador.
 
+## <a name="tpc-09">TPC 09</a> ##
+
+Implement Vinyl Web App including routes for all operations of TPC 06. 
+Also, develop integration tests to validate Vinyl routes.
