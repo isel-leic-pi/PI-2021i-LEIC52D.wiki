@@ -3,25 +3,25 @@
 * _08-10-2020_ - [Lesson 02 - Scopes, Tipos](#aula-02)
 * _09-10-2020_ - [Lesson 03 - Funções, Objectos e _Prototype_](#aula-03)
 * _13-10-2020_ - [Lesson 04 - Constructor, Prototype e Class](#aula-04)
-* _15-10-2020_ - Lesson 05 - Laboratório 1 - Functional Javascript Workshop
-* _15-10-2020_ - Lesson 06 - Laboratório 2 - Functional Javascript Workshop
-* _16-10-2020_ - Lesson 07 - Laboratório 3 - Functional Javascript Workshop
+* _15-10-2020_ - Lesson 05 - Lab 1 - Functional Javascript Workshop
+* _15-10-2020_ - Lesson 06 - Lab 2 - Functional Javascript Workshop
+* _16-10-2020_ - Lesson 07 - Lab 3 - Functional Javascript Workshop
 * _20-10-2020_ - [Lesson 08 - _calling convention_](#aula-08)
 * _22-10-2020_ - [Lesson 09 - Node.js](#aula-09)
 * _22-10-2020_ - [Lesson 10 - Sync versus Async](#aula-10)
-* _23-10-2020_ - Lesson 11 - Laboratório 4 - Functional Javascript Workshop
+* _23-10-2020_ - Lesson 11 - Lab 4 - Functional Javascript Workshop
 * _27-10-2020_ - [Lesson 12 - Developing asynchronous API](#aula-12)
 * _30-10-2020_ - [Lesson 13 - Web App and Enterprise Applications](#aula-13)
 * _30-10-2020_ - [Lesson 14 - Service](#aula-14)
-* _31-10-2020_ - Lesson 15 - Laboratório 5 - TPC06
-* _03-11-2020_ - Lesson 16 - Laboratório 6 - TPC06 e workshop Learn you Node
+* _31-10-2020_ - Lesson 15 - Lab 5 - TPC06
+* _03-11-2020_ - Lesson 16 - Lab 6 - TPC06 e workshop Learn you Node
 * _05-11-2020_ - [Lesson 17 - Unit tests, coverage and mocks](#aula-17)
 * _05-11-2020_ - [Lesson 18 - App Web and routing](#aula-18)
-* _06-11-2020_ - Lesson 19 - Laboratório 7 - TPC07 adição de testes unitários JEST
+* _06-11-2020_ - Lesson 19 - Lab 7 - TPC07 adição de testes unitários JEST
 * _10-11-2020_ - [Lesson 20 - App Web and routing](#aula-20)
 * _12-11-2020_ - [Lesson 21 - App Web and Integration Tests](#aula-21)
 * _12-11-2020_ - [Lesson 22 - Express](#aula-22)
-
+* _13-11-2020_ - [Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests](#aula-23)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -341,3 +341,12 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 ***
 * Composing _pipelines_ through [express.Router](https://expressjs.com/en/api.html#router): 
    * _A router object is an isolated instance of middleware and routes. You can think of it as a “mini-application,” capable only of performing middleware and routing functions. Every Express application has a built-in app router._
+***
+* [TPC9](TPC#tpc-09)
+
+## <a name="aula-23">Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests</a>
+
+* POST passing parameters in HTTP body rather than in query-string
+* [Using express `body-parser` middleware](http://expressjs.com/en/resources/middleware/body-parser.html)
+* `app.use(bodyParser.json())` for _application/json_
+* `app.use(bodyParser.multipart({ extended: false }))` for _application/x-www-form-urlencoded_
