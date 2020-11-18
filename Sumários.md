@@ -22,6 +22,10 @@
 * _12-11-2020_ - [Lesson 21 - App Web and Integration Tests](#aula-21)
 * _12-11-2020_ - [Lesson 22 - Express](#aula-22)
 * _13-11-2020_ - [Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests](#aula-23)
+* _17-11-2020_ - Lesson 24 - Lab 9 - Implementing Vinyl web app and integration tests
+* _19-11-2020_ - Lesson 25 - Lab 10 - Assignment Part 1
+* _19-11-2020_ - Lesson 26 - Lab 11 - Assignment Part 1
+
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
