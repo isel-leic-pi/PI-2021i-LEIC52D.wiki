@@ -350,6 +350,10 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
    * _A router object is an isolated instance of middleware and routes. You can think of it as a “mini-application,” capable only of performing middleware and routing functions. Every Express application has a built-in app router._
 ***
 * [TPC9](TPC#tpc-09)
+***
+Node.js 8 the right way: 
+* Capítulo 7 - Advantages of Express
+* Capítulo 7 - Serving APIs with Express
 
 ## <a name="aula-23">Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests</a>
 
