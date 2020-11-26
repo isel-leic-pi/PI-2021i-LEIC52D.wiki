@@ -352,8 +352,8 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 * [TPC9](TPC#tpc-09)
 ***
 Node.js 8 the right way: 
-* Capítulo 7 - Advantages of Express
-* Capítulo 7 - Serving APIs with Express
+* Chapter 7 - Advantages of Express
+* Chapter 7 - Serving APIs with Express
 
 ## <a name="aula-23">Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests</a>
 
