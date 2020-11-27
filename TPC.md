@@ -67,15 +67,15 @@ Also, develop integration tests to validate Vinyl routes.
   a bundle and get a book from the `bundles` and `books` indexes are made
   _sequentially_. Yet, those operations could run _concurrently_ instead.
   Modify this implementation such that HTTP requests are performed _concurrently_.
-2. Notice that previous issue also applies to function `addArtist(username, artist, cb)`.
+2. Notice that previous issue also applies to function `addArtist(username, artist, cb)` of `vinyl` module.
   In this case getting the `user` profile and getting `artist` from Last.fm can 
   be performed concurrently.
   DRY (Don't repeat yourself). Implement an auxiliary function that can run tasks concurrently.
   This function is `parallel(tasks, callback)`:
-  * "_Run the `tasks` array of functions in parallel.
-  If any of the functions pass an error to its callback,
-  the main `callback` is immediately called with the value
-  of the error. Once the `tasks` have completed, the results
-  are passed to the final `callback` as an array._"
+    * "_Run the `tasks` array of functions in parallel.
+      If any of the functions pass an error to its callback,
+      the main `callback` is immediately called with the value
+      of the error. Once the `tasks` have completed, the results
+      are passed to the final `callback` as an array._"
 3. Use previous  function `parallel` in methods `addBook` and `addArtist` to perform 
   requests concurrently.
