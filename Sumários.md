@@ -27,8 +27,9 @@
 * _19-11-2020_ - Lesson 26 - Lab 11 - Assignment Part 1
 * _20-11-2020_ - Lesson 27 - Lab 12 - Assignment Part 1
 * _24-11-2020_ - Lesson 28 - Lab 13 - Assignment Part 1
-* _26-11-2020_ - [Lesson 29 - ElasticSearch](#aula-29) (Chap 6 -- Commanding Databases)
-
+* _26-11-2020_ - [Lesson 29 - HTTP and ElasticSearch](#aula-29) (Chap 6 -- Commanding Databases)
+* _26-11-2020_ - [Lesson 30 - Manipulating Documents RESTfully](#aula-30) (Chap 7)
+* _27-11-2020_ - Lesson 31 - Lab 13 - Assignment Part 1
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -361,3 +362,81 @@ Node.js 8 the right way:
 * [Using express `body-parser` middleware](http://expressjs.com/en/resources/middleware/body-parser.html)
 * `app.use(bodyParser.json())` for _application/json_
 * `app.use(bodyParser.multipart({ extended: false }))` for _application/x-www-form-urlencoded_
+
+## <a name="aula-29">Lesson 29 - HTTP; ElasticSearch</a>
+
+***
+* Download: https://www.elastic.co/downloads/elasticsearch
+* ElasticSearch - Resources are JSON documents
+* ElasticSearch - _schema-free_ + RESTful + NoSQL
+* ElasticSearch - Stores and indexes JSON documents  via HTTP:
+  * [Elasticsearch Reference [7.10] » REST APIs » Document APIs » Index API](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html)
+* _run_: `> elasticsearch`
+* RESTFull API: HTTP based + Resources by URI
+  * HTTP GET - returns a resource
+  * HTTP PUT - updates a resource identified by given URI
+  * HTTP POST - inserts a new resources and generates a new URI
+  * HTTP DELETE - removes a resource
+* URI = `<elastic host>:<port>``/``index``/``type``/``<_id>`
+* URI e.g. `localhost:9200/tasks/_doc_/t01`
+* Use cases:
+   * `curl http://localhost:9200/_cat           ` -- info about the _cluster_
+   * `curl http://localhost:9200/_cat/indices   ` -- listing _indexes_
+   * `curl http://localhost:9200/_cat/indices?v ` -- v stands for verbose
+   * `curl http://localhost:9200/_all           ` -- details about all _indexes_
+   * `curl http://localhost:9200/tasks          ` -- details about a particular _index_, e.g. `tasks`
+   * `curl http://localhost:9200/tasks/_search  ` -- listing documents of an _index_, e.g. `tasks`
+   * `curl http://localhost:9200/tasks/_doc_/t01` -- details of a document with `_id` = `t01` and `type` = `_doc`
+* Manipulate: 
+   * `curl -X PUT http://localhost:9200/tasks             ` -- Creates an index e.g. `tasks`
+   * `curl -X DELETE http://localhost:9200/tasks/_doc_/t01` -- Removes the document with `_id` = `t01`
+   * `curl -X POST` versus `PUT` to create or update a document, e.g. `task1.json`:
+```
+> curl -X PUT --data "@task1.json" -H "Content-Type: application/json" http://localhost:9200/tasks/_doc/t01
+> curl -X POST --data "@task2.json" -H "Content-Type: application/json" http://localhost:9200/tasks/_doc
+```
+***
+* Node.js 8 the right way (2nd Edition) -  Chapter 6 -- Commanding Databases
+* SLIDES: [pi-52d-aula29-Commanding-Databases-via Rest.pdf](slides/pi-52d-aula29-Commanding-Databases-via-Rest.pdf)
+
+## <a name="aula-30">Aula 30 - _Manipulating Documents RESTfully_ (Chapter 7)</a>
+
+* _Project Gutenberg_ -- Project Gutenberg is a library of over 60,000 free eBooks.
+* `databases/rdf-to-bulk.js` -- JavaScript app that migrates RDF filed in XML  `-->` JSON (i.e. `bulk_pg.js`)
+* Insert JSON documents into ElasticSearch in  _bulk_ with content from`bulk_pg.json`:
+```
+curl -X POST 
+     -H "Content-Type: application/json" 
+     --data-binary "@bulk_pg.ldj" 
+     http://localhost:9200/books/_bulk
+```
+* Sample of a bundle: 
+```js
+{
+    "name": "light reading",
+    "books": [{
+        "id": "pg132",
+        "title": "The Art of War"
+    },{
+        "id": "pg2680",
+        "title": "Meditations",
+    },{
+        "id": "pg6456",
+        "title": "Public Opinion"
+    }]
+}
+```
+* module `Bundle` service:
+  * `create(name, cb)`
+  * `delete(id, cb)`
+  * `get(id, cb)`
+  * `addBook(id, pgId, cb)` `=>` includes 3 HTTP requests:
+     1. GET `/localhost:9200/bundles/bundle/<pgid>`
+     2. GET `/localhost:9200/books/book/<pgid>`
+     3. PUT `/localhost:9200/bundles/bundle/<pgid>` novo `bundle`
+* **ALERT** for the _sequential_ execution of 1. and 2. that could be performed _concurrently_ instead.
+* Implement a function `parallel(tasks, callback)` that:
+  * _Run the `tasks` array of functions in parallel. If any of the functions
+  pass an error to its callback, the main `callback` is immediately called 
+  with the value of the error. Once the `tasks` have completed, the results
+  are passed to the final `callback` as an array._
