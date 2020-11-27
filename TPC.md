@@ -63,7 +63,7 @@ Also, develop integration tests to validate Vinyl routes.
 
 ## <a name="tpc-10">TPC 10</a> ##
 
-1. Notice that in `addBook(id, pgid, cb)` method the HTTP request operations to get
+1. Notice that in `addBook(id, pgid, cb)` the HTTP requests to get
   a bundle and get a book from the `bundles` and `books` indexes are made
   _sequentially_. Yet, those operations could run _concurrently_ instead.
   Modify this implementation such that HTTP requests are performed _concurrently_.
