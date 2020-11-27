@@ -399,7 +399,7 @@ Node.js 8 the right way:
 * Node.js 8 the right way (2nd Edition) -  Chapter 6 -- Commanding Databases
 * SLIDES: [pi-52d-aula29-Commanding-Databases-via Rest.pdf](slides/pi-52d-aula29-Commanding-Databases-via-Rest.pdf)
 
-## <a name="aula-30">Aula 30 - _Manipulating Documents RESTfully_ (Chapter 7)</a>
+## <a name="aula-30">Lesson 30 - _Manipulating Documents RESTfully_ (Chapter 7)</a>
 
 * _Project Gutenberg_ -- Project Gutenberg is a library of over 60,000 free eBooks.
 * `databases/rdf-to-bulk.js` -- JavaScript app that migrates RDF filed in XML  `-->` JSON (i.e. `bulk_pg.js`)

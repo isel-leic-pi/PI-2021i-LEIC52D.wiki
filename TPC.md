@@ -60,3 +60,22 @@ detalhes e _top tracks_ de cada utilizador.
 
 Implement Vinyl Web App including routes for all operations of TPC 06. 
 Also, develop integration tests to validate Vinyl routes.
+
+## <a name="tpc-10">TPC 10</a> ##
+
+1. Notice that in `addBook(id, pgid, cb)` method the HTTP request operations to get
+  a bundle and get a book from the `bundles` and `books` indexes are made
+  _sequentially_. Yet, those operations could run _concurrently_ instead.
+  Modify this implementation such that HTTP requests are performed _concurrently_.
+2. Notice that previous issue also applies to function `addArtist(username, artist, cb)`.
+  In this case getting the `user` profile and getting `artist` from Last.fm can 
+  be performed concurrently.
+  DRY (Don't repeat yourself). Implement an auxiliary function that can run tasks concurrently.
+  This function is `parallel(tasks, callback)`:
+  * "_Run the `tasks` array of functions in parallel.
+  If any of the functions pass an error to its callback,
+  the main `callback` is immediately called with the value
+  of the error. Once the `tasks` have completed, the results
+  are passed to the final `callback` as an array._"
+3. Use previous  function `parallel` in methods `addBook` and `addArtist` to perform 
+  requests concurrently.
