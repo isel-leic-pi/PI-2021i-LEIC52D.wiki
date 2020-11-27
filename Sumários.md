@@ -29,7 +29,7 @@
 * _24-11-2020_ - Lesson 28 - Lab 13 - Assignment Part 1
 * _26-11-2020_ - [Lesson 29 - HTTP and ElasticSearch](#aula-29) (Chap 6 -- Commanding Databases)
 * _26-11-2020_ - [Lesson 30 - Manipulating Documents RESTfully](#aula-30) (Chap 7)
-* _27-11-2020_ - Lesson 31 - Lab 13 - Assignment Part 1
+* _27-11-2020_ - Lesson 31 - Lab 14 - Assignment Part 1
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -377,7 +377,7 @@ Node.js 8 the right way:
   * HTTP PUT - updates a resource identified by given URI
   * HTTP POST - inserts a new resources and generates a new URI
   * HTTP DELETE - removes a resource
-* URI = `<elastic host>:<port>``/``index``/``type``/``<_id>`
+* URI = `<elastic host>:<port>/index/type/<_id>`
 * URI e.g. `localhost:9200/tasks/_doc_/t01`
 * Use cases:
    * `curl http://localhost:9200/_cat           ` -- info about the _cluster_
