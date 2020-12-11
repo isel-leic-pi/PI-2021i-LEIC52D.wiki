@@ -30,9 +30,9 @@
 * _26-11-2020_ - [Lesson 29 - HTTP and ElasticSearch](#aula-29) (Chap 6 -- Commanding Databases)
 * _26-11-2020_ - [Lesson 30 - Manipulating Documents RESTfully](#aula-30) (Chap 7)
 * _27-11-2020_ - Lesson 31 - Lab 14 - Assignment Part 1
-* _11-12-2020_ - [Lesson 32 - Sequential vs Concurrent](#aula-32)
-* _11-12-2020_ - [Lesson 33 - Simplifying Code Flows with Promises (Chapter 7)](#aula-33)
-
+* _10-12-2020_ - [Lesson 32 - Sequential vs Concurrent](#aula-32)
+* _10-12-2020_ - [Lesson 33 - Simplifying Code Flows with Promises (Chapter 7)](#aula-33)
+* _11-12-2020_ - Lesson 34 - Lab 15 - Assignment Part 2
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
