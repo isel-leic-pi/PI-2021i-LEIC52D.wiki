@@ -30,6 +30,9 @@
 * _26-11-2020_ - [Lesson 29 - HTTP and ElasticSearch](#aula-29) (Chap 6 -- Commanding Databases)
 * _26-11-2020_ - [Lesson 30 - Manipulating Documents RESTfully](#aula-30) (Chap 7)
 * _27-11-2020_ - Lesson 31 - Lab 14 - Assignment Part 1
+* _11-12-2020_ - [Lesson 32 - Sequential vs Concurrent](#aula-32)
+* _11-12-2020_ - [Lesson 33 - Simplifying Code Flows with Promises (Chapter 7)](#aula-33)
+
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -440,3 +443,51 @@ curl -X POST
   pass an error to its callback, the main `callback` is immediately called 
   with the value of the error. Once the `tasks` have completed, the results
   are passed to the final `callback` as an array._
+
+
+## <a name="aula-32">Lesson 32 - Sequential vs Concurrent</a>
+
+* Highlight the _sequential_ execution of tasks: 1. _get bundle_ and 2. _get book_.
+* Compare the two possible approaches to perform those tasks: _sequential_ vs _concurrent_
+* Modify `addBook(id, pgid, cb)` of `bundles` to run 1. _get bundle_ and 2. _get book_ concurrently.
+* Modify `addArtist(id, pgid, cb)` of `vinyl` to run 1. _get user_ and 2. _search artist_ concurrently.
+* Extract to a distinct module the logic of running tasks concurrently and aggregating their results.
+* Implement in module `asyncutils` a function `parallel(tasks, callback)` that:
+  * "Run the tasks array of functions concurrently. If any of the functions pass
+    an error to its callback, the main _callback_ is immediately called with the
+    value of the error. Once the tasks have completed, the results are passed to
+    the final callback as an array."
+* !!!ALERT!!! to the order of the results in aggregation array.
+* Implement a unit test to validate `parallel(...)` of `asyncutils`
+* Update `bundles` and `vinyl` to take advantage of `parallel(...)`, e.g.:
+```js
+const task1 = cb => users.getUser(username, cb)
+const task2 = cb => lastfm.searchArtist(artist, cb)
+asyncutils.parallel([task1, task2], (err, res) => {
+   if(err) return cb(err)
+   const [user, arr] = res
+   if(arr.length == 0) return cb(Error('There is no artist with name ' + artist))
+   users.addArtist(user.username, arr[0].name, cb) 
+})
+``` 
+
+## <a name="aula-33">Lesson 33 - Simplifying Code Flows with Promises (Chapter 7)</a>
+
+* _https://en.wikipedia.org/wiki/Futures_and_promises_
+* _Promise_ - Container for an asynchronous result: _successful_ or _failure_.
+* Asynchronous alternatives examples:
+   1. _callback_ `(err, data) => {...}` -- `err` and `data` are 2 possible results.
+   2. `EventEmitters` `.on('error’, callback)` e `.on('data’, callback)`.
+   3. _Promise_  - e.g. Java `CompletableFuture`, .Net `Task`, Js `Promise`, etc
+   4. `async`/`await` -- in most environments e.g. Dotnet, Python, Js, etc. except Java.
+   5. suspend functions, e.g. Kotlin
+* Js `Promise`:
+  * 3 possible states: _Pending_, _Fulfilled_ (success) or _Rejected_ (error) 
+  * chaining a callback: `….then(callback)` or `….catch(callback)`
+  * `then()` and `catch()` return new `Promise` objects
+* Implement `delay(timeout, success)` that returns a `Promise`
+* Chaining `Promises` through `then()` that behaves like `flatMap()`
+***
+Node.js 8 the right way: 
+* Chapter 7 - Simplifying Code Flows with Promises
+* SLIDES: [pi-52d-aula32-sequential-vs-concurrent.pdf](slides/pi-52d-aula32-sequential-vs-concurrent.pdf)
