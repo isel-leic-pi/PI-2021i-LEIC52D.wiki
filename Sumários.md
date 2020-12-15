@@ -33,6 +33,7 @@
 * _10-12-2020_ - [Lesson 32 - Sequential vs Concurrent](#aula-32)
 * _10-12-2020_ - [Lesson 33 - Simplifying Code Flows with Promises (Chapter 7)](#aula-33)
 * _11-12-2020_ - Lesson 34 - Lab 15 - Assignment Part 2
+* _15-12-2020_ - [Lesson 35 - Promises (Chapter 7)](#aula-35)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -491,3 +492,30 @@ asyncutils.parallel([task1, task2], (err, res) => {
 Node.js 8 the right way: 
 * Chapter 7 - Simplifying Code Flows with Promises
 * SLIDES: [pi-52d-aula32-sequential-vs-concurrent.pdf](slides/pi-52d-aula32-sequential-vs-concurrent.pdf)
+
+## <a name="aula-35">Lesson 35 - Promises (Chapter 7)</a>
+
+* Refactoring `vinyl` app to use `Promises` rather than _callbacks_
+* `async` / `await` -- "_allows you to write pseudo-synchronous code to describe asynchronous computation._":
+  * Forgetting `try/catch` may lead to Unresolved Promises Warning!
+  * Chaining consecutive `await` calls may lead to a _sequential_ execution!
+* Module `require('fs').promises`
+* Module `fetch-node`
+* _Jest_ with promises
+* _Jest_ mocking `fetch-node`
+* Chaining continuations:
+```js
+function getTopTracks(username, limit) {
+  return users
+    .getUser(username)                                                   // P<User>
+    .then(user => user.artists)                                          // P<Array<Artist>>
+    .then(artists => artists.map(artist => lastfm.getTopTracks(artist))) // P<Array<P<Array<String>>>>
+    .then(arr => Promise.all(arr))                                       // P<Array<Array<String>>>
+    .then(tracks => tracks.map(arr => arr.slice(0, limit)))              // P<Array<Array<String>>>
+    .then(tracks => tracks.flat())                                       // P<Array<String>>>
+}
+
+```
+***
+Node.js 8 the right way: 
+* Chapter 7 - Emulating Synchronous Style with async and await
