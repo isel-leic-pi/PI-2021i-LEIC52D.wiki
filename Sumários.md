@@ -34,6 +34,8 @@
 * _10-12-2020_ - [Lesson 33 - Simplifying Code Flows with Promises (Chapter 7)](#aula-33)
 * _11-12-2020_ - Lesson 34 - Lab 15 - Assignment Part 2
 * _15-12-2020_ - [Lesson 35 - Promises (Chapter 7)](#aula-35)
+* _17-12-2020_ - [Lesson 36 - Web app and Template Engine](#aula-36)
+
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -519,3 +521,40 @@ function getTopTracks(username, limit) {
 ***
 Node.js 8 the right way: 
 * Chapter 7 - Emulating Synchronous Style with async and await
+* SLIDES: [pi-52d-aula35-promises.pdf](slides/pi-52d-aula35-promises.pdf)
+
+## <a name="aula-35">Lesson 36 - Web app and Template Engine</a>
+
+* HTML: structure and content semantics
+* E.g. semantic elements: `<caption>`, `<thead>`, `<nav>`, etc
+* Elements, Tags and Attributes
+* Text nodes
+* HTML basics:
+   * `<!DOCTYPE html>`
+   * `<html>`, `<body>`
+   * `<head>`
+   * `<meta charset="utf-8">`
+* _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+***
+* CSS: styling language to define HTML content presentation.
+* CSS: _Selector_, _Properties_ e _Values_
+* Syntax: `selector{propriedade:valor; ...}`
+* _inline_, _internal_ e _external_ styles.
+***
+* **GetBootstrap**
+* `<link href="bootstrap.min.css" rel="stylesheet">`
+* Responsive, mobile-first front-end web development
+***
+* _View_ -- Template for HTML presentations
+* **handlebars** _semantic templates_
+* `data` -- **context object** -- referência na _view_ através de `{{.}}`
+* Layouts and `{{{body}}}`
+* Express with handlebars:
+  1. `npm install --save hbs`
+  2. `app.set('view engine', 'hbs')` and `app.set('views', './lib/views')`
+  4. `resp.render(<view name>, <object>)`
+*  _view handlebars_ : 
+   * `{{#each property-array}} … {{/each}}`
+   * `{{#if }} ...{{else }}`
+***
+* SLIDES: [pi-52d-aula36-web-app.pdf](slides/pi-52d-aula36-web-app.pdf)
