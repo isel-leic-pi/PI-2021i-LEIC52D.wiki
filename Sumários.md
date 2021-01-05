@@ -523,7 +523,7 @@ Node.js 8 the right way:
 * Chapter 7 - Emulating Synchronous Style with async and await
 * SLIDES: [pi-52d-aula35-promises.pdf](slides/pi-52d-aula35-promises.pdf)
 
-## <a name="aula-35">Lesson 36 - Web app and Template Engine</a>
+## <a name="aula-36">Lesson 36 - Web app and Template Engine</a>
 
 * HTML: structure and content semantics
 * E.g. semantic elements: `<caption>`, `<thead>`, `<nav>`, etc
@@ -556,5 +556,22 @@ Node.js 8 the right way:
 *  _view handlebars_ : 
    * `{{#each property-array}} … {{/each}}`
    * `{{#if }} ...{{else }}`
+***
+* SLIDES: [pi-52d-aula36-web-app.pdf](slides/pi-52d-aula36-web-app.pdf)
+
+## <a name="aula-39">Lesson 39 - Forms</a>
+
+* HTML, Handlebars and CSS
+* CSS frameworks e.g. Bootstrap
+* CSS use of classes e.g. `container`, `table`, `table-striped`, etc
+* External CSS
+* Serving static resources. E.g. `express.static()`
+***
+* Forms
+* Submiting data through POST
+* `enctype` `application/x-www-form-urlencoded`
+* `app.use(bodyParser.urlencoded({ extended: false }))`
+* Body parameters on `req.body`
+* Post/Redirect/Get (PRG) idiom that lets the page shown after a form submission be reloaded, shared, or bookmarked without ill effects.
 ***
 * SLIDES: [pi-52d-aula36-web-app.pdf](slides/pi-52d-aula36-web-app.pdf)
