@@ -35,7 +35,11 @@
 * _11-12-2020_ - Lesson 34 - Lab 15 - Assignment Part 2
 * _15-12-2020_ - [Lesson 35 - Promises (Chapter 7)](#aula-35)
 * _17-12-2020_ - [Lesson 36 - Web app and Template Engine](#aula-36)
+* _17-12-2020_ - Lesson 37 - Lab 16 - Assignment Part 2
+* _18-12-2020_ - Lesson 38 - Lab 17 - Assignment Part 2 and 3
+* _05-01-2021_ - [Lesson 39 - Forms](#aula-39)
 
+Lesson 39 - Forms
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
