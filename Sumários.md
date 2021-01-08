@@ -38,6 +38,11 @@
 * _17-12-2020_ - Lesson 37 - Lab 16 - Assignment Part 2
 * _18-12-2020_ - Lesson 38 - Lab 17 - Assignment Part 2 and 3
 * _05-01-2021_ - [Lesson 39 - Forms](#aula-39)
+* _07-01-2021_ - [Lesson 40 - Cookies and Session](#aula-40)
+* _07-01-2021_ - [Lesson 41 - Authentication and `passport](#aula-41)
+* _08-01-2021_ - Lesson 42 - Lab 18 - Assignment Part 3
+
+
 
 Lesson 39 - Forms
 
@@ -579,3 +584,43 @@ Node.js 8 the right way:
 * Post/Redirect/Get (PRG) idiom that lets the page shown after a form submission be reloaded, shared, or bookmarked without ill effects.
 ***
 * SLIDES: [pi-52d-aula36-web-app.pdf](slides/pi-52d-aula36-web-app.pdf)
+
+
+## <a name="aula-40">Lesson 40 - Cookies and Session</a>
+
+* **Authentications** includes:
+     * 1x Credentials `--->` User `--->` User Id (on session state)
+     * Further requests: User ID `---->` User (on Web App)
+***
+* **Cookies** keep stateful information across different HTTP requests.
+* **Cookies** attributes: `expires`, `domain` e `path`.
+* Module `cookie-parser`.
+* Use cases:
+   * Read: `req.cookies`
+   * Write: `resp.cookie(key, value)`
+* Setup Middleware for session state: `app.use(expressSession({...}))`
+* `req.session` - read write properties kept in session state
+***
+Node.js 8 the right way: 
+* Chapter 9 - Managing User Sessions in Express
+***
+* SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](pi-52d-aula40-cookies-session-authentication.pdf)
+
+     
+## <a name="aula-41">Lesson 41 - Authentication and `passport`</a>
+
+* **Authentications** includes:
+     * 1x Credentials `--->` User `--->` User Id (on session state)
+     * Further requests: User ID `---->` User (on Web App)
+* `passport` includes:
+   1. `passport.session()` - _middleware_ to keep User Id in session state.
+   2. `passport.initialize()` - _middleware_ that setup `req` with methods: 
+      * `req.login(user, cb)` `--->` updates `req.user` and stores User Id in session.
+      * `req.logout()` `--->` deletes `req.user` and User Id from session.
+      * `req.isAuthenticated()` `--->` `true` or `false` as a result of`req.login()` or `req.logout()`.
+* `req.login(user, callback)`:
+   * Error if it fails to create a new session for the user.
+   * Uses  **`passport.serialize`** to get the User Id that is stored in session.
+* `passport.session()` uses `passport.serialize` to build the User instance from the User Id.
+***
+* SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](pi-52d-aula40-cookies-session-authentication.pdf)
