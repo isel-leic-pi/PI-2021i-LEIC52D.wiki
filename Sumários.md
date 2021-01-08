@@ -622,6 +622,6 @@ Node.js 8 the right way:
 * `req.login(user, callback)`:
    * Error if it fails to create a new session for the user.
    * Uses  **`passport.serialize`** to get the User Id that is stored in session.
-* `passport.session()` uses `passport.serialize` to build the User instance from the User Id.
+* `passport.session()` uses **`passport.deserialize`** to build the User instance from the User Id.
 ***
 * SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](pi-52d-aula40-cookies-session-authentication.pdf)
