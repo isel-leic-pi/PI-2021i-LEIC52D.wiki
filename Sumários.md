@@ -585,7 +585,6 @@ Node.js 8 the right way:
 ***
 * SLIDES: [pi-52d-aula36-web-app.pdf](slides/pi-52d-aula36-web-app.pdf)
 
-
 ## <a name="aula-40">Lesson 40 - Cookies and Session</a>
 
 * **Authentications** includes:
@@ -605,7 +604,7 @@ Node.js 8 the right way:
 Node.js 8 the right way: 
 * Chapter 9 - Managing User Sessions in Express
 ***
-* SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](pi-52d-aula40-cookies-session-authentication.pdf)
+* SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](slides/pi-52d-aula40-cookies-session-authentication.pdf)
 
      
 ## <a name="aula-41">Lesson 41 - Authentication and `passport`</a>
@@ -624,4 +623,4 @@ Node.js 8 the right way:
    * Uses  **`passport.serialize`** to get the User Id that is stored in session.
 * `passport.session()` uses **`passport.deserialize`** to build the User instance from the User Id.
 ***
-* SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](pi-52d-aula40-cookies-session-authentication.pdf)
+* SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](slides/pi-52d-aula40-cookies-session-authentication.pdf)
