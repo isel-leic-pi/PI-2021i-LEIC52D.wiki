@@ -593,6 +593,7 @@ Node.js 8 the right way:
      * Further requests: User ID `---->` User (on Web App)
 ***
 * **Cookies** keep stateful information across different HTTP requests.
+* Request header `Cookie` and response header `Set-Cookie`
 * **Cookies** attributes: `expires`, `domain` e `path`.
 * Module `cookie-parser`.
 * Use cases:
