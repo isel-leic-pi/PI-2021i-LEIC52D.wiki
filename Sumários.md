@@ -41,8 +41,7 @@
 * _07-01-2021_ - [Lesson 40 - Cookies and Session](#aula-40)
 * _07-01-2021_ - [Lesson 41 - Authentication and `passport](#aula-41)
 * _08-01-2021_ - Lesson 42 - Lab 18 - Assignment Part 3
-
-
+* _12-01-2021_ - [Lesson 43 - Frontend Js, DOM and fetch()](#aula-43)
 
 Lesson 39 - Forms
 
@@ -624,3 +623,37 @@ Node.js 8 the right way:
 * `passport.session()` uses **`passport.deserialize`** to build the User instance from the User Id.
 ***
 * SLIDES: [pi-52d-aula40-cookies-session-authentication.pdf](slides/pi-52d-aula40-cookies-session-authentication.pdf)
+
+## <a name="aula-43">Lesson 43 - Frontend Js, DOM and fetch()</a>
+
+* _front-end_ -- Resources in HTML, CSS and JavaScript to produce a GUI
+* `<script type='text/javascript' src='/js/vinyl.js'></script>`
+* [JavaScript DOM API](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction):
+  * Data representation of the objects that comprise the structure and content of a document on the web.
+  * API that enables the connection between web pages to scripts/programming languages.
+* `fetch()` - Browser API to perform HTTTP request in Javascript.
+  * `node-fetch` shares the same API of `fetch()`
+***
+* Use cases of Javascript DOM:
+  * `window` - reference to a `Window` object that contains a `document`
+  * `document` – reference to root `Element`
+  * `document.location` – information about the URL of the document
+  * `document.getElementById(<String>)` - return an `Element` by its id
+  * `<Element>.addEventListener(type: String, listener: Function)`
+  * `<Node>.querySelector(<selector>)` – first occurrence 
+  * `<Node>.querySelectorAll(<selector>)` – returns a list of `Node` objects with all occurrences
+  * `<Node>.insertAdjacentHTML(position, String)` - where `position` may be: `'afterbegin'`, `'beforeend'`, etc
+  * `<Node>.innerHTML` - gets or sets the HTML or XML markup contained within the element.
+  * `<Node>.remove()` - removes the node from the document it belongs to.
+***
+* `Event` – _EventHandler_ and _EventListener_
+```js
+interface EventTarget : Node{ 
+   void  addEventListener(String type, EventListener listener, bool Capture/Buble);
+}
+```
+* e.g. `buttonElement.addEventListener('click', function (event) {...})`
+* Alternative: `node.["on" + type] = handler()`: **AVOID** it in HTML documents.
+  * Event handler property as a placeholder, to which a single event handler can be assigned.
+***
+* SLIDES: [pi-52d-aula43-javascript-dom-and-fetch.pdf](slides/pi-52d-aula43-javascript-dom-and-fetch.pdf)
