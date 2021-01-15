@@ -42,8 +42,10 @@
 * _07-01-2021_ - [Lesson 41 - Authentication and `passport](#aula-41)
 * _08-01-2021_ - Lesson 42 - Lab 18 - Assignment Part 3
 * _12-01-2021_ - [Lesson 43 - Frontend Js, DOM and fetch()](#aula-43)
+* _14-01-2021_ - [Lesson 44 - Frontend Js, DOM and fetch()](#aula-44)
+* _14-01-2021_ - Lesson 45 - Lab 18 - Assignment Part 3
+* _15-01-2021_ - Lesson 46 - Lab 18 - Assignment Part 3
 
-Lesson 39 - Forms
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd edition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -655,5 +657,20 @@ interface EventTarget : Node{
 * e.g. `buttonElement.addEventListener('click', function (event) {...})`
 * Alternative: `node.["on" + type] = handler()`: **AVOID** it in HTML documents.
   * Event handler property as a placeholder, to which a single event handler can be assigned.
+***
+* SLIDES: [pi-52d-aula43-javascript-dom-and-fetch.pdf](slides/pi-52d-aula43-javascript-dom-and-fetch.pdf)
+
+## <a name="aula-44">Lesson 44 - Frontend Js, DOM and fetch()</a>
+
+Vinyl Web App:
+* Implement server routes to handle delete on `/api/vinyl/users/:username/artists/:artist`
+* Implement service for `removeArtist()` on module `users` and unit tests.
+* Using `fetch('api/...', {method: 'DELETE', ...})` to former route.
+* **NOTICE** the browser does not refresh (nor redirect) on response status 300 for a request via `fetch()`.
+* [HTML data attributes](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes) for extensibility and data that should be associated with elements.
+* Alternatives: 
+  * [Hidden input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/hidden)
+  * ~~User programmer own attributes~~ Avoid it
+  * HTML data attributes.
 ***
 * SLIDES: [pi-52d-aula43-javascript-dom-and-fetch.pdf](slides/pi-52d-aula43-javascript-dom-and-fetch.pdf)
